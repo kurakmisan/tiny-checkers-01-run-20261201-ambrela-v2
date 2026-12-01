@@ -1,10 +1,10 @@
-# tiny-checkers-01-run-20261201-ambrela
+# tiny-checkers-01-run-20261201-ambrela-v2
 
 [![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/kurakmisan/tiny-checkers-01-run-20261201-ambrela/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/kurakmisan/tiny-checkers-01-run-20261201-ambrela/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/kurakmisan/tiny-checkers-01-run-20261201-ambrela-v2/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/kurakmisan/tiny-checkers-01-run-20261201-ambrela-v2/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine (8x8 English draughts) in 4,087 bytes of Python 3.13 stdlib.
+A checkers engine (8x8 English draughts) in 4,090 bytes of Python 3.13 stdlib.
 Bitboards, alpha-beta with a transposition table, killer + history move ordering,
 capture extension, and iterative deepening to a fixed node budget (deterministic:
 same position, same move, every replay). No model calls, no clock in the search.
